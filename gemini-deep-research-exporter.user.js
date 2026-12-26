@@ -2,10 +2,10 @@
 // @name         Gemini Deep Research Exporter (Interactive HTML & Word)
 // @name:zh-CN   Gemini Deep Research 一键导出（交互 HTML / Word）
 // @namespace    https://github.com/w328753671/gemini-deep-research-exporter
-// @version      3.0.0
+// @version      3.0.1
 // @description  Export Google Gemini Deep Research reports (with SafeContentFrame interactive charts, virtualized images, tables, TOC, and deduplicated citations) locally to offline Interactive HTML or formatted Word (.docx). 100% client-side, zero data upload.
 // @description:zh-CN 将 Google Gemini 图文混编 Deep Research 报告（含 SafeContentFrame 交互看板、虚拟化懒加载图谱、SVG、Canvas、表格、大纲与去重参考来源）一键本地导出为出版级离线可交互 HTML 或排版精美的 Word (.docx) 文档，零数据上传。
-// @author       w328753671
+// @author       SharpArrow
 // @license      MIT
 // @homepageURL  https://github.com/w328753671/gemini-deep-research-exporter
 // @supportURL   https://github.com/w328753671/gemini-deep-research-exporter/issues

@@ -3,8 +3,9 @@
 [中文说明](#中文说明) | [English](#english)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Version](https://img.shields.io/badge/version-3.0.0-047857.svg)](CHANGELOG.md)
-[![Install from GitHub](https://img.shields.io/badge/Install%20Userscript-Tampermonkey-00485B?logo=tampermonkey)](https://raw.githubusercontent.com/w328753671/gemini-deep-research-exporter/main/gemini-deep-research-exporter.user.js)
+[![Version](https://img.shields.io/badge/version-3.0.1-047857.svg)](CHANGELOG.md)
+[![Install from GreasyFork](https://img.shields.io/badge/GreasyFork-Install-670000?logo=greasyfork)](https://greasyfork.org/zh-CN/scripts/612846-gemini-deep-research-exporter-interactive-html-word)
+[![Install from GitHub](https://img.shields.io/badge/GitHub%20Raw-Install-00485B?logo=tampermonkey)](https://raw.githubusercontent.com/w328753671/gemini-deep-research-exporter/main/gemini-deep-research-exporter.user.js)
 
 ---
 
@@ -19,7 +20,7 @@
 
 ### 为什么需要它？
 
-| 痛点 | Gemini 原生「导出到文档」 | 本插件 (`v3.0.0`) |
+| 痛点 | Gemini 原生「导出到文档」 | 本插件 (`v3.0.1`) |
 | --- | --- | --- |
 | 正文排版 | 图文报告常退化为裸露 `**` / `###` 纯文本 | 语义白名单清洗，彻底去除 40,000+ 混淆 class 与样式噪音 |
 | 交互图表 / 看板 | 全部丢失 | `document-start` 三重捕获 `SafeContentFrame` 源码，离线完整保留交互 |
@@ -32,7 +33,7 @@
 1. 确保浏览器已安装 [Tampermonkey](https://www.tampermonkey.net/)（或 Violentmonkey）。
 2. 点击一键安装：
    - **GitHub 直装**：[点击安装 `gemini-deep-research-exporter.user.js`](https://raw.githubusercontent.com/w328753671/gemini-deep-research-exporter/main/gemini-deep-research-exporter.user.js)
-   - **GreasyFork 社区镜像**：发布同步后在此补充直链
+   - **GreasyFork 社区镜像（推荐）**：[点击前往 GreasyFork 一键安装](https://greasyfork.org/zh-CN/scripts/612846-gemini-deep-research-exporter-interactive-html-word)
 3. 打开任意 Google Gemini Deep Research 报告页并 **刷新一次页面（`Cmd+R` / `F5`）**（确保在 `document-start` 阶段捕获所有沙箱交互看板）。
 4. 点击报告顶部「文档」按钮旁自动出现的 **`导出交互 HTML`** 或 **`导出 Word`**（也可从 Tampermonkey 菜单触发）。
 
@@ -61,7 +62,7 @@ A **100% client-side** Tampermonkey / Violentmonkey userscript that exports rich
 ### Installation
 
 1. Install [Tampermonkey](https://www.tampermonkey.net/) or Violentmonkey.
-2. Click to install: [Install `gemini-deep-research-exporter.user.js`](https://raw.githubusercontent.com/w328753671/gemini-deep-research-exporter/main/gemini-deep-research-exporter.user.js).
+2. Click to install via [GreasyFork](https://greasyfork.org/scripts/612846-gemini-deep-research-exporter-interactive-html-word) or directly from [GitHub Raw](https://raw.githubusercontent.com/w328753671/gemini-deep-research-exporter/main/gemini-deep-research-exporter.user.js).
 3. Open a Gemini Deep Research report and **refresh the page once** so `document-start` hooks capture all embedded `SafeContentFrame` widgets.
 4. Click **`导出交互 HTML`** or **`导出 Word`** next to Gemini's native Docs button (or trigger from the Tampermonkey extension menu).
 

@@ -1,5 +1,11 @@
 # Changelog
 
+## [3.0.1] - 2026-12-26
+
+### Changed
+- Updated author attribution to `SharpArrow` across userscript metadata and MIT license.
+- Added live GreasyFork install badge and mirror links to `README.md`.
+
 ## [3.0.0] - 2026-12-25
 
 ### Added
